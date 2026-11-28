@@ -30,7 +30,7 @@ Files are in `brand/`:
 
 ## Page texts
 
-Check with him that 0757 359 952 is the number for customers before publishing.
+Replace `[TELEFON]` with the number he confirms for customers (`[TELEFON_INTL]` is the same number as `407xxxxxxxx`, for links).
 
 ### Facebook page
 
@@ -41,7 +41,7 @@ Check with him that 0757 359 952 is the number for customers before publishing.
 | Username | `roofingserviceromania` (if taken: `roofingservice.romania`) |
 | Bio (max 101 characters) | `Acoperișuri noi, reparații și jgheaburi în toată România. Cereți o ofertă pe WhatsApp.` |
 | Service area | Romania |
-| Button | Send WhatsApp message, number 0757 359 952 |
+| Button | Send WhatsApp message, number `[TELEFON]` |
 
 **Details / About:**
 ```
@@ -66,7 +66,7 @@ Cum cereți o ofertă:
 | Name | Roofing Service Romania |
 | Username | `roofingservice.romania` (if taken: `roofingserviceromania`) |
 | Category | Roofing Service |
-| Link | `https://wa.me/40757359952` |
+| Link | `https://wa.me/[TELEFON_INTL]` |
 
 **Bio** (max 150 characters):
 ```
@@ -101,4 +101,5 @@ Use only his real photos and jobs. Don't invent numbers, years or guarantees.
 
 1. He creates the Facebook page, Instagram account and WhatsApp Business profile with the texts above. Then he adds Toma as a page admin, or Toma creates them and gives him access.
 2. Lead form and ads: follow `../playbooks/meta-lead-form.md` (location question as short answer: `Localitatea și județul`).
+   Privacy policy for the form: text `Politica de confidențialitate`, link `https://ctoma0915-bit.github.io/Business-grower/roofing-service-romania/confidentialitate/` (live once merged to main). When he gives his firm's legal name and CUI, add them to that page, as on the Euro Tetto page.
 3. **Overlap:** other roofing clients already advertise in București and Ilfov. Leave București and Ilfov out of his ads unless Toma decides otherwise.
