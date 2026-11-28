@@ -1,16 +1,60 @@
 # Acoperișul Top Construct
 
-ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof structures), metal and ceramic tiles, sheet metal, gutters, chimney flashing, dormers, terraces and gazebos. Area: Timișoara, the nearby communes, and Timiș county for larger jobs. Website https://acoperisultopconstruct.ro/. Added on 27 Nov 2026.
+ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof structures), metal and ceramic tiles, sheet metal, gutters, chimney flashing, dormers, terraces and gazebos. Area: Timișoara, the nearby communes, and Timiș county for larger jobs. Website https://acoperisultopconstruct.ro/. Added on 27 Nov 2026; full social media kit on 28 Nov 2026.
 
 **Before publishing:**
-- **Phone:** written as `[TELEFON]` below. This repo is public, so the number is not stored here. Check which number goes on the pages: the number he gave Toma or the one on his website (they differ).
+- **Phone:** written as `[TELEFON]` below (in links: `40[TELEFON]` without the leading 0). This repo is public, so the number is not stored here. Check which number goes on the profiles: the number he gave Toma or the one on his website (they differ).
 - **Claims:** his site mentions a warranty, "peste 100 de lucrări" and a 5.0 Google rating. These texts use none of them until he confirms.
-- **Overlap:** no regional roofing client in Timiș. Acoperișul tău perfect and HRL target all of Romania, so for the ads, exclude Timiș from theirs or split by type of work.
-- **Photos:** only his own job photos. Check that every photo shows his own work, and leave out the ones from abroad if he only works in Timiș.
+- **Overlap:** HRL's ads target "România fără București-Ilfov" (which includes Timiș) and Acoperișul tău perfect targets all of Romania. Before his ads go live, Toma decides: exclude Timiș from those two, or split by type of work.
+- **Photos:** only his own job photos (the 10 already in ad account 1448702690687230, listed under "Photos" below). Some may be from jobs abroad: ask him, and never caption a photo with a town in Timiș unless he confirms the job was there.
 
-## Facebook page (new)
+## Status (28 Nov 2026)
 
-**Create it:** from Toma's Facebook profile → **Pagini → Creați o pagină nouă**. Then add the page to the business partner's Business Suite so it can be used with ad account 1448702690687230. Once he has a Facebook account, add him as an admin too.
+| Profile | Has it? | Kit |
+|---|---|---|
+| Facebook page | No (not in Toma's ad account) | Ready, below |
+| Instagram | No | Ready, below |
+| WhatsApp Business | Unknown: ask him whether his number already runs WhatsApp Business | Ready, below |
+| Google Business Profile | **Probably yes**: his site links a Google Maps listing with 5 reviews. Check it before creating a new one, since a duplicate gets suspended | Texts ready, below |
+| TikTok | No account found with these usernames | Ready, below |
+
+**Usernames:** `acoperisultopconstruct` and `acoperisul.top.construct` found no TikTok account (28 Nov 2026). Instagram and Facebook only show whether a name is free at sign-up (they hide it from logged-out checks), so try them in this order there: `acoperisultopconstruct` → `acoperisul.top.construct` → `acoperisultopconstruct.tm`.
+
+## Brand
+
+Files are in `brand/`. `sursa-brand.html` is the source; render it with Playwright (screenshot of `#logo .logo`, `#logoalb .logo`, `#profil`, `#coperta`). If he already has a logo, use his instead.
+
+| File | Use |
+|---|---|
+| `profil-1080.png` | Profile picture on Facebook, Instagram, WhatsApp Business, TikTok and Google (1080×1080, safe for the round crop) |
+| `coperta-facebook-1640x624.png` | Facebook cover (text kept in the centre for the mobile crop) |
+| `logo.png` / `logo-alb.png` | Logo for light / dark backgrounds, transparent |
+| `simbol.svg` / `simbol-fundal-inchis.svg` | The symbol alone, as a vector |
+
+**The symbol:** two roof lines over a house: the upper roof line is the "top" roof. Drawn as shapes, so the SVGs need no font.
+
+**Colours:** navy `#1E2731` (the same as the ad band); orange `#B8631A` on light backgrounds, `#E8913A` on dark ones; white. **Font:** Archivo (Bold 700 for "ACOPERIȘUL", Black 900 for "TOP CONSTRUCT").
+
+## Photos (his own, already in the ad account)
+
+| Code | Hash | Photo |
+|---|---|---|
+| F1 | `2d98bb089bb99a6975b225c587e3f0ae` | Ceramic beaver-tail tiles + 3 roof windows, blue sky (best one) |
+| F2 | `51e34c6906fd2ca5ee0bce2271fa0e11` | Green metal tile, snow guards (a man far away on the ridge: crop him out or skip) |
+| F3 | `3ae3297c5ee5f8c2d3c54f4bddbb4ed7` | Glazed red tiles + new zinc gutter |
+| F4 | `3e27984677951ac17f4e5442af60428d` | Glazed red tiles, gable, scaffolding |
+| F5 | `6ed532d51b97ac7851df346dae4720ef` | Glazed red tiles along the gutter, wet |
+| F6 | `f42563207355233c2388494cd32e0a0c` | Grey trapezoidal sheet with ridge flashing |
+| F7 | `f465c483a4b647d8d29dd93e9e54ae1a` | Grey trapezoidal sheet + gutter |
+| F8 | `910939f0031be2c4025bc4e856d96404` | Black trapezoidal sheet at sunset |
+| F9 | `3e74cfeb7bbfe922fd17ec324909612c` | Bilka underlay + battens (work in progress) |
+| F10 | `87a28bb6adfc95856a4d4c440d3d8877` | New battens on old structure (work in progress) |
+
+To download one: `ads_get_ad_images` with the hash and `fields: ["download_url"]`.
+
+## Facebook page
+
+**Create it:** from Toma's Facebook profile → **Pagini → Creați o pagină nouă**. Then add the page to the business partner's Business Suite so it can be used with ad account 1448702690687230. Once he has a Facebook account of his own, add him as an admin too, so the page is also his.
 
 | Field | Text |
 |---|---|
@@ -22,6 +66,8 @@ ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof str
 | Service area | Timișoara + Timiș county |
 | Phone | `[TELEFON]` |
 | Website | https://acoperisultopconstruct.ro/ |
+| Hours | Ask him (his site says Mon–Fri 08:00–19:00; confirm) |
+| Profile picture / cover | `brand/profil-1080.png` / `brand/coperta-facebook-1640x624.png` |
 | Button | Send WhatsApp message (*Trimiteți mesaj pe WhatsApp*), number `[TELEFON]` |
 
 **Details / About:**
@@ -47,7 +93,7 @@ Lucrăm în Timișoara, Dumbrăvița, Giroc, Chișoda, Ghiroda, Moșnița Nouă,
 WhatsApp: wa.me/40[TELEFON]
 ```
 
-## Instagram (new)
+## Instagram
 
 1. In the Instagram app: **Creați un cont nou**, with an email Toma controls for now. Change it to his email when the account is handed over.
 2. Settings → **Tip de cont și instrumente → Treceți la un cont profesional → Afacere**, category **Roofing Service**.
@@ -59,6 +105,8 @@ WhatsApp: wa.me/40[TELEFON]
 | Name | Acoperișul Top Construct |
 | Username | `acoperisultopconstruct` (if taken: `acoperisul.top.construct`, then `acoperisultopconstruct.tm`) |
 | Category | Roofing Service |
+| Profile picture | `brand/profil-1080.png` |
+| Contact button | WhatsApp / Call, `[TELEFON]` |
 | Links | `https://wa.me/40[TELEFON]`, titled `Cereți ofertă pe WhatsApp`; second link `https://acoperisultopconstruct.ro/` |
 
 **Bio** (max 150 characters; this one is 128, at most 132 if Instagram counts emoji as 2):
@@ -69,15 +117,40 @@ WhatsApp: wa.me/40[TELEFON]
 📍 Timișoara și județul Timiș
 ```
 
+## First 3 posts (Facebook and Instagram)
+
+Post them before any ads, so the profiles aren't empty. Only his photos; fill the brackets only with what he confirms.
+
+1. **Introduction**: F1 (Instagram: crop to 4:5).
+   ```
+   Bine ați venit la Acoperișul Top Construct! 🏠
+   Facem acoperișuri noi și reparații în Timișoara și în județul Timiș: dulgherie, țiglă metalică și ceramică, tablă și jgheaburi.
+   Trimiteți-ne 2–3 poze cu acoperișul pe WhatsApp și vă spunem ce e de făcut 👉 wa.me/40[TELEFON]
+   ```
+2. **A finished job**: carousel F3 + F4 + F5.
+   ```
+   Acoperiș din țiglă ceramică glazurată, cu jgheaburi noi. [Localitatea, doar dacă o confirmă.]
+   Vă gândiți la un acoperiș nou sau la înlocuirea celui vechi? Scrieți-ne pe WhatsApp cu 2–3 poze și localitatea.
+   ```
+3. **What's under the tiles**: carousel F9 + F10.
+   ```
+   Ce nu se vede la un acoperiș gata: folia anticondens și caroiajul din șipci de sub țiglă. De ele depinde cât ține acoperișul.
+   Așa arată înainte să punem învelitoarea. Aveți întrebări despre acoperișul dumneavoastră? Scrieți-ne.
+   ```
+
 ## WhatsApp Business
+
+If his number already runs ordinary WhatsApp, he moves it to WhatsApp Business in the app (the chats stay). Settings → **Instrumente pentru afaceri**.
 
 - **Name:** Acoperișul Top Construct
 - **Category:** Home Improvement (*Îmbunătățiri pentru locuință*)
+- **Profile picture:** `brand/profil-1080.png`
+- **Address:** Timișoara, jud. Timiș · **Website:** https://acoperisultopconstruct.ro/ · **Hours:** as he confirms
 - **Description:**
 ```
 Acoperișuri noi și reparații în Timișoara și județul Timiș: dulgherie, astereală, țiglă metalică și ceramică, tablă, jgheaburi, gulere de coș, lucarne, terase și foișoare. Trimiteți-ne poze și localitatea, și vă răspundem cu pașii următori.
 ```
-- **Greeting message:**
+- **Greeting message** (*Mesaj de întâmpinare*):
 ```
 Bună ziua! Mulțumim pentru mesaj. Ca să vă putem ajuta, trimiteți-ne vă rog:
 1. 2–3 poze cu acoperișul
@@ -85,26 +158,94 @@ Bună ziua! Mulțumim pentru mesaj. Ca să vă putem ajuta, trimiteți-ne vă ro
 3. Ce lucrare doriți (acoperiș nou, înlocuire, reparație, jgheaburi sau altceva)
 Vă răspundem cât mai repede.
 ```
+- **Away message** (*Mesaj de absență*, outside his hours):
+```
+Bună ziua! Acum suntem pe șantier sau în afara programului. Lăsați-ne poze cu acoperișul și localitatea, și vă răspundem cât putem de repede.
+```
+- **Quick replies** (*Răspunsuri rapide*):
+  - `/poze`:
+    ```
+    Ca să vă spunem ce e de făcut, trimiteți-ne vă rog 2–3 poze cu acoperișul: una de departe, cu toată casa, și 1–2 de aproape, cu zona cu probleme.
+    ```
+  - `/masuratori`:
+    ```
+    Prețul depinde de suprafață, de material și de cât lemn trebuie schimbat, așa că oferta o facem după măsurători. Ce zi și ce oră vă convin pentru o vizită? Ne spuneți și adresa?
+    ```
+  - `/zona`:
+    ```
+    Lucrăm în Timișoara și în localitățile din jur (Dumbrăvița, Giroc, Chișoda, Ghiroda, Moșnița Nouă, Săcălaz) și, pentru lucrări mai mari, în tot județul Timiș. În ce localitate este casa?
+    ```
 
-## First 3 posts (so the page isn't empty before the ads)
+## Google Business Profile (Google Maps)
 
-Use only his real photos. Fill the brackets from what he says about each job.
+**First check his existing listing:** his site links a Google Maps listing with 5 reviews. Ask him whether he manages it (business.google.com, with his Google account). If he does, just update it with the texts below. If nobody manages it, use **Revendicați această afacere** on the listing. Create a new profile only if no listing exists: a duplicate gets suspended.
 
-1. **Introduction**, with his best finished roof:
-   ```
-   Bine ați venit la Acoperișul Top Construct! Facem acoperișuri noi și reparații în Timișoara și în județul Timiș: dulgherie, țiglă metalică și ceramică, tablă și jgheaburi. Trimiteți-ne câteva poze pe WhatsApp și vă spunem ce e de făcut.
-   ```
-2. **A finished job**, with before and after photos:
-   ```
-   Acoperiș [nou / înlocuit] în [localitate]: [țiglă ceramică / țiglă metalică / tablă], cu [folie anticondens, șipci, jgheaburi noi]. Vă gândiți la ceva asemănător? Scrieți-ne pe WhatsApp.
-   ```
-3. **Work in progress**, with the underlay and battens photo:
-   ```
-   Ce nu se vede la un acoperiș gata: folia anticondens și caroiajul din șipci de sub țiglă. De ele depinde cât ține acoperișul. Așa arată înainte să punem învelitoarea.
-   ```
+| Field | Text |
+|---|---|
+| Name | Acoperișul Top Construct (exactly as on the sign/invoices: no extra keywords, Google suspends those) |
+| Main category | Roofing contractor (*Antreprenor acoperișuri*) |
+| Other categories | Gutter cleaning service (*Serviciu de curățare a jgheaburilor*), only if he does it; Carpenter (*Tâmplar*/*Dulgher*); Construction company (*Companie de construcții*) |
+| Address | Service-area business: **hide the address** (Piața Alexandru Mocioni is the registered office, not a place customers visit) |
+| Service area | Timișoara, Dumbrăvița, Giroc, Chișoda, Ghiroda, Moșnița Nouă, Săcălaz, Sânmihaiu Român, Remetea Mare, Dudeștii Noi, Becicherecu Mic, Utvin, Județul Timiș |
+| Phone | `[TELEFON]` |
+| Website | https://acoperisultopconstruct.ro/ |
+| Hours | As he confirms |
+| Logo / cover | `brand/profil-1080.png` / F1 |
 
-## Next steps
+**Description** (max 750 characters; this one is 504):
+```
+Acoperișul Top Construct face acoperișuri noi și reparații în Timișoara și în localitățile din jur, iar pentru lucrări mai mari în tot județul Timiș.
 
-1. Toma creates the page and the Instagram account with these texts, then links them to the business partner's Business Suite.
-2. Profile picture and cover: his logo, if he has one; otherwise make a brand kit like `../euro-tetto/brand/`.
-3. Lead form and ads: follow `../playbooks/meta-lead-form.md`. Target Timișoara and Timiș county, with ads created paused.
+Lucrăm tot acoperișul: dulgherie și șarpante, astereală, folie anticondens, caroiaj din șipci, țiglă metalică, țiglă ceramică și tablă, jgheaburi, burlane și gulere de coș. Facem și lucarne, terase și foișoare.
+
+Pentru o ofertă, trimiteți-ne pe WhatsApp 2–3 poze cu acoperișul și localitatea. Venim la măsurători și vă spunem ce e de făcut și cât costă.
+```
+
+**Services** (add each under *Servicii*, without prices):
+Acoperiș nou complet · Înlocuire acoperiș · Dulgherie și șarpante · Montaj astereală · Montaj folie anticondens · Caroiaj din șipci · Montaj țiglă metalică · Montaj țiglă ceramică · Montaj tablă cutată și fălțuită · Reparații acoperiș și infiltrații · Jgheaburi și burlane · Gulere de coș · Lucarne · Terase · Foișoare
+
+**Verification** (only for a new or claimed profile):
+1. business.google.com → **Adăugați afacerea** (or **Revendicați** on the existing listing), signed in with *his* Google account, so the profile is his.
+2. Pick "I deliver goods and services to my customers" and hide the address.
+3. Google picks the method: usually a **video** (one continuous clip showing a street sign or landmark in Timișoara, the van or tools with the company name, and him opening the business app or showing a document with the company name), sometimes a phone call or SMS. He films it; it can't be done for him.
+4. Review takes a few days. After it's verified: add Toma as **Manager** (Settings → *Persoane și acces*).
+
+**First posts on Google:** F1, F3 and F9 as photos, plus post 1 above as an *Actualizare* with the button **Apelați** or **Aflați mai multe** (his site).
+
+## TikTok
+
+1. In the TikTok app: sign up with an email Toma controls for now, then **Setări → Cont → Treceți la Cont de afaceri**, category **Home Improvement / Services**.
+2. Profile: name, username, bio and link below; picture `brand/profil-1080.png`.
+
+| Field | Text |
+|---|---|
+| Name | Acoperișul Top Construct |
+| Username | `acoperisultopconstruct` (no account found on 28 Nov 2026; fallback `acoperisul.top.construct`) |
+| Bio (max 80 characters; this one is 76) | `Acoperișuri noi și reparații 🏠 Timișoara și jud. Timiș. Ofertă pe WhatsApp 👇` |
+| Link | `https://wa.me/40[TELEFON]` (TikTok shows the link only on business accounts, sometimes only after 1,000 followers; until then the bio points to WhatsApp and the number goes in "Contact") |
+
+**3 video ideas** (photo slideshows from his own photos; 8–15 s, a trending sound kept low, the text on screen):
+1. **"De la șipci la țiglă"**: F10 → F9 → F1. On screen: `Structura` → `Folie + șipci` → `Gata ✅`. Caption: `Ce se ascunde sub un acoperiș bine făcut 🏠 #acoperis #timisoara #dulgherie`
+2. **"Ce acoperiș alegeți?"**: F1 (ceramică) → F2 (țiglă metalică) → F6 (tablă) → F3 (ceramică glazurată), one word on each: `Ceramică?` `Țiglă metalică?` `Tablă?` `Glazurată?`. Ending: `Scrieți-ne în comentarii ce ați alege 👇`. Caption: `Ce acoperiș ați pune pe casa voastră? #acoperis #tiglametalica #timisoara`
+3. **"Detaliile care contează"**: zooms (Ken Burns) on F5 (gutter line) → F7 (gutter) → F6 (ridge flashing). On screen: `Jgheabul` → `Burlanul` → `Coama`. Ending: `Trimiteți-ne poze cu acoperișul vostru pe WhatsApp`. Caption: `3 detalii pe care să le verificați înainte de iarnă #acoperis #jgheaburi #timisoara`
+
+When he can, short videos filmed on the job (a 360° turn on the scaffolding, a before/after) work better than photos. Never film people on the roof without visible fall protection.
+
+## Order of work for Toma
+
+1. Confirm the phone number, hours and claims with him; ask about the Google listing and WhatsApp.
+2. Facebook page → link to the business partner's Business Suite → Instagram → link to the page.
+3. Profile picture, cover, and the 3 posts on both.
+4. WhatsApp Business, Google, TikTok (he does the Google verification video).
+5. Then the lead form and ads (below).
+
+## Meta lead form and ads (blocked)
+
+On 28 Nov 2026, the ad account has **no page and no Instagram** for him, so no form or ads can be created yet. Missing, in order:
+1. The Facebook page, added to the business partner's Business Suite and visible to ad account 1448702690687230.
+2. The Lead Ads Terms accepted for that page.
+3. The privacy policy page (`confidentialitate/`, like the other clients).
+4. The lead form, built from `../playbooks/meta-lead-form.md`. The phone number on the ending screen must be decided first.
+5. A decision on the overlap with HRL and Acoperișul tău perfect in Timiș.
+
+Then: 4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F6 and F9, created **paused**. Activation and budget only with Toma's OK.
