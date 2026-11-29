@@ -142,3 +142,6 @@ Images are in `reclame/` (1080×1350; `sursa.html` regenerates them). The photos
 - Ad set `Euro Tetto · România · Formular` (120249832163070133): all of Romania, 25+, Advantage+ audience and placements, optimized for leads on the form, page 1412430991961574 + Instagram `eurotetto.ro`.
 - Ads (button "Obțineți ofertă" → form 2967181710302655): ET 1 Acoperiș și gard (120249832176240133), ET 2 Asortate (120249832176480133), ET 3 Acoperiș nou (120249832176750133), ET 4 Montaj (120249832177020133).
 - Check cost per request after 3 days; pause weak ads, never delete them.
+- 28 Nov 2026: ET 5 Țiglă metalică (120249894897160133) and ET 6 Gard metalic (120249894897220133) added as **drafts** in the same ad set (not published, no spend). Images `reclame/reclama-5-tigla-metalica.png` and `reclama-6-gard-metalic.png`. Publish only with Toma's OK.
+- 28 Nov 2026 check: no delivery errors, no rejected ads. ET 1: 42.54 lei, 3 leads (14.18 lei/lead); ET 3: 7.59 lei, 0; ET 4: 1.69 lei, 0; ET 2: 0.70 lei, 0. None meets the pause rule.
+- Social media kits: `social-media.md`.
