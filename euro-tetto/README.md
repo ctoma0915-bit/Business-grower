@@ -3,10 +3,10 @@
 EURO TETTO S.R.L. (CUI 45421905), Boldești-Scăeni, Prahova: metal roof tiles, metal fences, gutters, roof and fence installation; authorised Caretta distributor. Website https://eurotetto.eu/, Facebook page "Euro Tetto" (103983255618115). Added on 24 Nov 2026.
 
 **Before publishing:**
-- Phone: 0766 378 899 is used below (confirmed on his site). The site also shows 0766 368 899 once; confirm with him.
+- Phone numbers are written as `[TELEFON]` (his customer number, from his site) and `[TELEFON_TOMA]` (Toma's number, on the lead form) because this repo is public. [TELEFON] is used below (confirmed on his site). The site also shows [TELEFON_2] once; confirm with him.
 - Area: **all of Romania** (Toma, 25 Nov 2026). Budget: **15 lei/day** (Toma, 25 Nov 2026).
 - Overlap: Acoperișul tău perfect and HRL also target all of Romania. Split by type of work: Euro Tetto ads are about metal tiles, fences and gutters (new work), not leaks or repairs.
-- Phone on the lead form (ending text and call button): **Toma's number, 0738 049 791** (Toma, 25 Nov 2026), so leads reach Toma first. The page, Instagram and WhatsApp links keep his own 0766 378 899.
+- Phone on the lead form (ending text and call button): **Toma's number, `[TELEFON_TOMA]`** (Toma, 25 Nov 2026), so leads reach Toma first. The page, Instagram and WhatsApp links keep his own [TELEFON].
 - Images: Toma confirmed (24 Nov 2026) that the photos from eurotetto.eu may be used in the ads.
 - Claims: only what his site says ("distribuitor autorizat Caretta", "livrare rapidă", "garanție extinsă").
 
@@ -40,10 +40,10 @@ He asked Toma (24 Nov 2026) to make a fresh Facebook page and Instagram account.
 | Username | `eurotetto` (if taken: `eurotetto.ro`, then `eurotetto.prahova`) |
 | Bio (max 101 characters; this one is 98) | `Țiglă metalică, garduri metalice și jgheaburi, cu montaj. Distribuitor autorizat Caretta. Prahova.` |
 | Address | Showroom on DN1A, Boldești-Scăeni, Prahova (ask him for the exact number) |
-| Phone | 0766 378 899 |
+| Phone | [TELEFON] |
 | Website | https://eurotetto.eu/ |
 | Email | contact@eurotetto.eu |
-| Button | Send WhatsApp message (*Trimiteți mesaj pe WhatsApp*), number 0766 378 899 |
+| Button | Send WhatsApp message (*Trimiteți mesaj pe WhatsApp*), number [TELEFON] |
 
 **Details / About:**
 ```
@@ -58,7 +58,7 @@ Ce facem:
 Distribuitor autorizat Caretta.
 Showroom: DN1A, Boldești-Scăeni, Prahova.
 
-Cereți o ofertă pe WhatsApp: wa.me/40766378899
+Cereți o ofertă pe WhatsApp: wa.me/[TELEFON]
 ```
 
 ## Instagram (new, made by Toma)
@@ -74,7 +74,7 @@ Cereți o ofertă pe WhatsApp: wa.me/40766378899
 | Username | **`eurotetto.ro`** (created 25 Nov 2026; `eurotetto` and `euro.tetto` were taken) |
 | Category | Roofing Service |
 | Profile picture | his logo (ask him for it) |
-| Link | `https://wa.me/40766378899`, titled `Cereți ofertă pe WhatsApp` (second link: `https://eurotetto.eu/`) |
+| Link | `https://wa.me/[TELEFON]`, titled `Cereți ofertă pe WhatsApp` (second link: `https://eurotetto.eu/`) |
 
 **Bio** (max 150 characters; this one is 134):
 ```
@@ -115,9 +115,9 @@ Built from `../playbooks/meta-lead-form.md`. Create it in **business.facebook.co
 
 **Ending screen:**
 - Headline: `Gata! Am primit cererea ✅`
-- Description: `Vă sunăm noi în cel mai scurt timp, de pe 0738 049 791. Nu mai trebuie să faceți nimic.`
+- Description: `Vă sunăm noi în cel mai scurt timp, de pe [TELEFON_TOMA]. Nu mai trebuie să faceți nimic.`
   (Switch to "astăzi" only if he really calls the same day.)
-- Button: **Call business**, text `Sunați-ne acum`, number `+40 738 049 791`
+- Button: **Call business**, text `Sunați-ne acum`, number `[TELEFON_TOMA]`
 
 **Form ID: 2967181710302655** (published by Toma, 25 Nov 2026).
 
