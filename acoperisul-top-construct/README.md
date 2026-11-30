@@ -285,6 +285,21 @@ After publishing, send the **form ID**: the ads can't be built without it.
 👉 Apăsați „Obțineți ofertă”: numele și telefonul se completează singure. Durează 5 secunde, gratuit și fără obligații.
 ```
 
-## Ads (next)
+**Form ID: 1669566168201957** (published by Toma, 30 Nov 2026).
 
-4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F9 and F10 (complete roofs: ceramic tiles, underlay, battens), all of Romania, created **paused**. Activation and budget only with Toma's OK. Blocked only by the form ID.
+## Ads
+
+Images are in `reclame/` (1080×1350), made in Canva from the Euro Tetto layout (copies of DAHb_BUkt9Q: DAHcZ50ir1w, DAHcZ-WGQhY, DAHcZ9bv1aw, DAHcZ1PD7js) with his real photos, unedited. No AI disclosure (real photos); Advantage+ image edits turned off.
+
+| # | Image | Photo | Headline on image |
+|---|---|---|---|
+| 1 | `tc-1-acoperis-nou.jpg` | Ceramic tiles + roof windows | Acoperiș nou, de la șarpantă la țiglă. |
+| 2 | `tc-2-sarpanta-lac.jpg` | New trusses over an old flat roof, by a lake | Șarpantă nouă din lemn, făcută de la zero. |
+| 3 | `tc-3-acoperis-in-lucru.jpg` | House with new battens, tiles stacked | Acoperiș nou complet, cu folie, șipci și țiglă. |
+| 4 | `tc-4-tigla-jgheab.jpg` | Glazed red tiles + new gutter | Țiglă ceramică nouă, cu jgheaburi noi. |
+
+**In Meta (30 Nov 2026), staged as a draft in Ads Manager, not published:**
+- Campaign `Top Construct · Formular · Toată țara` (120249915019580133): Leads, **20 lei/day** at campaign level (Toma, 30 Nov 2026), lowest cost.
+- Ad set `Top Construct · România · Formular` (120249915026800133): all of Romania, 25+, Advantage+ audience and placements, leads on the form, page 1381704361702642 + Instagram `acoperisultopconstruct`.
+- Ads (button "Obțineți ofertă" → form 1669566168201957): TC 1 Acoperiș nou (120249915027910133), TC 2 Șarpantă nouă (120249915028010133), TC 3 Acoperiș în lucru (120249915028190133), TC 4 Țiglă ceramică + jgheab (120249915028230133).
+- Publish only with Toma's OK.
