@@ -23,27 +23,30 @@ So start new clients on form ads. Add WhatsApp ads only as a small extra, if at 
 
 ## 2. Create the form (the client does this; our Meta tools can't)
 
-**Goal:** the person taps the ad, sees their name and phone already filled in, taps one answer and sends, with nothing to type and nothing to think about. Every extra screen, field or long text loses people.
+**Goal:** the person taps the ad, sees their name and phone already filled in, taps two answers, checks the details once and sends. There's nothing to type, but sending is a deliberate choice. Every extra field or long text loses people; a send that wasn't meant wastes the client's time.
+
+**Lesson from November 2026:** the one-tap "More volume" forms brought requests, but most were people who sent the form by accident, with name and phone prefilled and one tap. Since 30 Nov the default is **Higher intent** with two tap questions. It's still nothing to type, but it filters out accidental sends.
 
 Create it in **business.facebook.com → All tools → Instant forms → Create form**. If Meta asks, accept the **Lead Ads Terms**.
 
 **Changing a form:** once published, a form can't be edited. Open the list of forms, choose **Duplicate**, change the copy, publish it, then move the ads to the new form ID.
 
-**Form name** (only the client sees it): `[FIRMA] · Ofertă rapidă`
+**Form name** (only the client sees it): `[FIRMA] · Ofertă · intenție`
 
-**Form type:** **More volume** ("Volum mai mare").
-- **Why:** sending is one tap, with no extra review screen.
-- **The cost:** a few more wrong numbers. Calling every lead within 15 minutes covers that.
-- **When to switch:** use **Higher intent** only if more than about 1 in 4 numbers turn out wrong.
+**Form type:** **Higher intent** ("Intenție mai mare").
+- **Why:** before sending, Meta shows a review screen where the person checks their name and phone and confirms. This stops accidental sends.
+- **The cost:** a few fewer requests. They are real people who meant to ask, so the client calls fewer wrong or puzzled numbers.
+- **More volume** (one tap, no review): use it only for a short test when a client gets too few requests, and check how many turn out accidental. (Untested since the switch.)
 
-**Intro:** turn it **off**, so the form opens straight on the questions. If Meta insists on an intro, use only the ad image and the headline `Ofertă gratuită în 5 secunde`, with no description.
+**Intro:** turn it **off**, so the form opens straight on the questions. If Meta insists on an intro, use only the ad image and the headline `Ofertă gratuită, fără să scrieți nimic`, with no description.
 
 **Questions description** (the line above the questions; this is what removes doubt):
 ```
 ✅ Gratuit și fără obligații
 ✅ Numele și telefonul sunt deja completate
-👉 Alegeți o variantă și apăsați Trimiteți
+👉 Alegeți 2 răspunsuri, verificați datele și apăsați Trimiteți. Vă sună [FIRMA] pentru ofertă.
 ```
+The last line tells people exactly what happens after they send, so nobody sends by mistake.
 
 **Questions**, in this order:
 1. **Custom question → Multiple choice:** `Cu ce vă putem ajuta?`.
@@ -55,7 +58,10 @@ Create it in **business.facebook.com → All tools → Instant forms → Create 
    | Roofing | `Îmi intră apa în casă` · `Acoperiș nou sau înlocuire` · `Reparație la acoperiș` · `Jgheaburi și burlane` |
    | Windows | `Ferestre noi` · `Schimb ferestrele vechi` · `Ușă de exterior` · `Reparație / reglaj` |
    | Renovations | `Renovare completă` · `Baie sau bucătărie` · `Zugrăveli și finisaje` · `Altă lucrare` |
-2. **Prefill questions:**
+2. **Custom question → Multiple choice:** `Când ar trebui făcută lucrarea?`
+   - Answers: `Cât mai repede` · `În următoarele 1–3 luni` · `Mă interesează doar prețul deocamdată`.
+   - It is one more tap, not typing. A person who sent by accident rarely picks two answers, and the client sees who to call first.
+3. **Prefill questions:**
    - **Full name** and **Phone number**. Meta fills both in from the person's profile.
    - **National clients only:** also add **City** ("Oraș"). It is prefilled too, so it costs no typing.
    - **Local clients:** don't ask for the location. The ad's targeting already covers the area; ask for the address on the call.
@@ -79,7 +85,7 @@ When it's published, ask the client for the **form ID**. Ads can't be created wi
 
 **Ad text:** end it with the same promise as the form, for example:
 ```
-👉 Apăsați „Obțineți ofertă”: numele și telefonul se completează singure. Durează 5 secunde, gratuit și fără obligații.
+👉 Apăsați „Obțineți ofertă”: numele și telefonul se completează singure, alegeți 2 răspunsuri și trimiteți. Gratuit și fără obligații.
 ```
 
 ## 3. Build the ads (Meta Ads tools)
