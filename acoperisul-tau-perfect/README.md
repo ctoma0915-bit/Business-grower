@@ -166,6 +166,7 @@ Images in `reclame/` (1080×1350; `sursa.html` and `sursa-foto.html` regenerate 
 | 5 | `reclama-5-foto-iarna.png` | Schimbați acoperișul înainte de iarnă. |
 | 11 | `reclama-11-foto-termoizolatie-frig.png` | Vă e frig în casă iarna? (termoizolație) |
 | 12 | `reclama-12-foto-termoizolatie-pod.png` | Termoizolație pentru pod și mansardă. |
+| 13 | `reclama-13-foto-brasov.png` | Acoperiș nou sau reparații în județul Brașov? (ad set Brașov) |
 
 **Primary texts:**
 - Leak: `Vă intră apa în casă? Trimiteți-ne cererea și vă spunem ce e de făcut la acoperiș.`
