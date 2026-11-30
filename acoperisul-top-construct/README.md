@@ -285,6 +285,13 @@ After publishing, send the **form ID**: the ads can't be built without it.
 👉 Apăsați „Obțineți ofertă”: numele și telefonul se completează singure. Durează 5 secunde, gratuit și fără obligații.
 ```
 
+**New standard (Toma, 30 Nov 2026): Higher intent forms.** One-tap forms brought mostly accidental requests. Replacement form `Acoperișul Top Construct · Ofertă v2` (duplicate of the live one):
+- Type **Higher intent**, intro off; description: `✅ Gratuit și fără obligații` / `✅ Numele și telefonul sunt deja completate` / `👉 Alegeți 2 răspunsuri, verificați datele și apăsați Trimiteți. Vă sună Acoperișul Top Construct pentru ofertă.`
+- Q1 as above; Q2 `Când ar trebui făcută lucrarea?`: `Cât mai repede` · `În următoarele 1–3 luni` · `Mă interesează doar prețul deocamdată`.
+- Prefill name, phone, city (national). Ending screen unchanged.
+- Ad text last line: `👉 Apăsați „Obțineți ofertă”: numele și telefonul se completează singure, alegeți 2 răspunsuri și trimiteți. Gratuit și fără obligații.`
+- Then: 4 new ads with the new form ID, and pause (never delete) the 4 old ones once the new ones deliver.
+
 **Form ID: 1669566168201957** (published by Toma, 30 Nov 2026).
 
 ## Ads
