@@ -276,7 +276,7 @@ Built from `../playbooks/meta-lead-form.md`. Create it in **business.facebook.co
 **Ending screen:**
 - Headline: `Gata! Am primit cererea ✅`
 - Description: `Vă sunăm noi în cel mai scurt timp, de pe [TELEFON]. Nu mai trebuie să faceți nimic.`
-- Button: **Call business**, text `Sunați-ne acum`, number `[TELEFON]` (Toma's number).
+- Button: **View website**, text `Vedeți lucrările noastre`, link `https://acoperisultopconstruct.ro/` (Toma, 30 Nov 2026).
 
 After publishing, send the **form ID**: the ads can't be built without it.
 
