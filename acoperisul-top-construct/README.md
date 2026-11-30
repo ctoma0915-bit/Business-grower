@@ -3,7 +3,7 @@
 ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof structures), metal and ceramic tiles, sheet metal, gutters, chimney flashing, dormers, terraces and gazebos. Area: Timișoara, the nearby communes, and Timiș county for larger jobs. Website https://acoperisultopconstruct.ro/. Added on 27 Nov 2026; full social media kit on 28 Nov 2026.
 
 **Before publishing:**
-- **Phone:** written as `[TELEFON]` below (in links: `40[TELEFON]` without the leading 0). This repo is public, so the number is not stored here. Check which number goes on the profiles: the number he gave Toma or the one on his website (they differ).
+- **Phone:** written as `[TELEFON]` below (in links: `40[TELEFON]` without the leading 0). **`[TELEFON]` = Toma's own number** (Toma, 30 Nov 2026), on every profile, button, link and the lead form, so customers reach Toma first (as with HRL). The digits are not stored here because the repo is public.
 - **Claims:** his site mentions a warranty, "peste 100 de lucrări" and a 5.0 Google rating. These texts use none of them until he confirms.
 - **Overlap:** HRL's ads target "România fără București-Ilfov" (which includes Timiș) and Acoperișul tău perfect targets all of Romania. Before his ads go live, Toma decides: exclude Timiș from those two, or split by type of work.
 - **Photos:** only his own job photos (the 10 already in ad account 1448702690687230, listed under "Photos" below). Some may be from jobs abroad: ask him, and never caption a photo with a town in Timiș unless he confirms the job was there.
@@ -233,7 +233,7 @@ When he can, short videos filmed on the job (a 360° turn on the scaffolding, a 
 
 ## Order of work for Toma
 
-1. Confirm the phone number, hours and claims with him; ask about the Google listing and WhatsApp.
+1. Confirm the hours and claims with him; ask about the Google listing and WhatsApp.
 2. Facebook page → link to the business partner's Business Suite → Instagram → link to the page.
 3. Profile picture, cover, and the 3 posts on both.
 4. WhatsApp Business, Google, TikTok (he does the Google verification video).
@@ -245,7 +245,7 @@ On 28 Nov 2026, the ad account has **no page and no Instagram** for him, so no f
 1. The Facebook page, added to the business partner's Business Suite and visible to ad account 1448702690687230.
 2. The Lead Ads Terms accepted for that page.
 3. The privacy policy page (`confidentialitate/`, like the other clients).
-4. The lead form, built from `../playbooks/meta-lead-form.md`. The phone number on the ending screen must be decided first.
+4. The lead form, built from `../playbooks/meta-lead-form.md`. Ending screen and call button: Toma's number.
 5. A decision on the overlap with HRL and Acoperișul tău perfect in Timiș.
 
 Then: 4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F6 and F9, created **paused**. Activation and budget only with Toma's OK.
