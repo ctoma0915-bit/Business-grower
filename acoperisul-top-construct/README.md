@@ -248,4 +248,4 @@ On 28 Nov 2026, the ad account has **no page and no Instagram** for him, so no f
 4. The lead form, built from `../playbooks/meta-lead-form.md`. Ending screen and call button: Toma's number.
 5. Done: split by type of work approved, whole country (see Overlap above).
 
-Then: 4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F6 and F9, created **paused**. Activation and budget only with Toma's OK.
+Then: 4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F9 and F10 (complete roofs: ceramic tiles, underlay, battens), targeting all of Romania, created **paused**. Activation and budget only with Toma's OK.
