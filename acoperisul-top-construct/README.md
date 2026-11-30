@@ -1,12 +1,12 @@
 # Acoperișul Top Construct
 
-ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof structures), metal and ceramic tiles, sheet metal, gutters, chimney flashing, dormers, terraces and gazebos. Area: Timișoara, the nearby communes, and Timiș county for larger jobs. Website https://acoperisultopconstruct.ro/. Added on 27 Nov 2026; full social media kit on 28 Nov 2026.
+ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof structures), metal and ceramic tiles, sheet metal, gutters, chimney flashing, dormers, terraces and gazebos. Based in Timișoara; **works in all of Romania** (Toma, 30 Nov 2026). Website https://acoperisultopconstruct.ro/. Added on 27 Nov 2026; full social media kit on 28 Nov 2026.
 
 **Before publishing:**
 - **Phone:** written as `[TELEFON]` below (in links: `40[TELEFON]` without the leading 0). **`[TELEFON]` = Toma's own number** (Toma, 30 Nov 2026), on every profile, button, link and the lead form, so customers reach Toma first (as with HRL). The digits are not stored here because the repo is public.
 - **Claims:** his site mentions a warranty, "peste 100 de lucrări" and a 5.0 Google rating. These texts use none of them until he confirms.
-- **Overlap:** HRL's ads target "România fără București-Ilfov" (which includes Timiș) and Acoperișul tău perfect targets all of Romania. Before his ads go live, Toma decides: exclude Timiș from those two, or split by type of work.
-- **Photos:** only his own job photos (the 10 already in ad account 1448702690687230, listed under "Photos" below). Some may be from jobs abroad: ask him, and never caption a photo with a town in Timiș unless he confirms the job was there.
+- **Overlap:** Acoperișul tău perfect, HRL and Euro Tetto also target all of Romania, and Nord Roof has București + Ilfov. Proposed split by type of work: his ads are about complete roofs built from scratch (carpentry and roof structure, ceramic tiles, underlay and battens), which his photos show. They stay away from repairs and gutters (Acoperișul tău perfect), metal tiles and fences (Euro Tetto), and standing-seam metal, modular houses and terraces (HRL). Exclude București + Ilfov. Toma decides.
+- **Photos:** only his own job photos (the 10 already in ad account 1448702690687230, listed under "Photos" below). Some may be from jobs abroad: ask him, and never caption a photo with a town unless he confirms the job was there.
 
 ## Status (28 Nov 2026)
 
@@ -61,9 +61,9 @@ To download one: `ads_get_ad_images` with the hash and `fields: ["download_url"]
 | Page name | Acoperișul Top Construct |
 | Category | Roofing Service (*Serviciu de acoperișuri*), plus Contractor |
 | Username | `acoperisultopconstruct` (if taken: `acoperisul.top.construct`, then `acoperisultopconstruct.tm`) |
-| Bio (max 101 characters; this one is 90) | `Acoperișuri noi și reparații: dulgherie, țiglă metalică și ceramică, jgheaburi. Timișoara.` |
+| Bio (max 101 characters; this one is 94) | `Acoperișuri noi și reparații: dulgherie, țiglă metalică și ceramică, jgheaburi. Toată România.` |
 | Address | Timișoara, jud. Timiș (show the city only, not the registered office) |
-| Service area | Timișoara + Timiș county |
+| Service area | Romania (entire country) |
 | Phone | `[TELEFON]` |
 | Website | https://acoperisultopconstruct.ro/ |
 | Hours | Ask him (his site says Mon–Fri 08:00–19:00; confirm) |
@@ -72,7 +72,7 @@ To download one: `ads_get_ad_images` with the hash and `fields: ["download_url"]
 
 **Details / About:**
 ```
-Acoperișul Top Construct face acoperișuri noi și reparații în Timișoara și în localitățile din jur.
+Acoperișul Top Construct face acoperișuri noi și reparații în toată România. Suntem din Timișoara și mergem cu echipa oriunde în țară.
 
 Ce facem:
 • Acoperișuri complete, de la șarpantă la jgheaburi
@@ -88,7 +88,7 @@ Cum cereți o ofertă:
 2. Spuneți-ne localitatea și ce lucrare doriți
 3. Venim la măsurători și vă facem oferta
 
-Lucrăm în Timișoara, Dumbrăvița, Giroc, Chișoda, Ghiroda, Moșnița Nouă, Săcălaz și în tot județul Timiș.
+Lucrăm în toată România: în orașe, comune și sate.
 
 WhatsApp: wa.me/40[TELEFON]
 ```
@@ -109,12 +109,12 @@ WhatsApp: wa.me/40[TELEFON]
 | Contact button | WhatsApp / Call, `[TELEFON]` |
 | Links | `https://wa.me/40[TELEFON]`, titled `Cereți ofertă pe WhatsApp`; second link `https://acoperisultopconstruct.ro/` |
 
-**Bio** (max 150 characters; this one is 128, at most 132 if Instagram counts emoji as 2):
+**Bio** (max 150 characters; this one is 137, at most 141 if Instagram counts emoji as 2):
 ```
 🏠 Acoperișuri noi și reparații
 🪵 Dulgherie · Țiglă metalică și ceramică
 💧 Jgheaburi · Gulere de coș
-📍 Timișoara și județul Timiș
+📍 Timișoara · lucrăm în toată România
 ```
 
 ## First 3 posts (Facebook and Instagram)
@@ -124,7 +124,7 @@ Post them before any ads, so the profiles aren't empty. Only his photos; fill th
 1. **Introduction**: F1 (Instagram: crop to 4:5).
    ```
    Bine ați venit la Acoperișul Top Construct! 🏠
-   Facem acoperișuri noi și reparații în Timișoara și în județul Timiș: dulgherie, țiglă metalică și ceramică, tablă și jgheaburi.
+   Facem acoperișuri noi și reparații în toată România: dulgherie, țiglă metalică și ceramică, tablă și jgheaburi.
    Trimiteți-ne 2–3 poze cu acoperișul pe WhatsApp și vă spunem ce e de făcut 👉 wa.me/40[TELEFON]
    ```
 2. **A finished job**: carousel F3 + F4 + F5.
@@ -148,7 +148,7 @@ If his number already runs ordinary WhatsApp, he moves it to WhatsApp Business i
 - **Address:** Timișoara, jud. Timiș · **Website:** https://acoperisultopconstruct.ro/ · **Hours:** as he confirms
 - **Description:**
 ```
-Acoperișuri noi și reparații în Timișoara și județul Timiș: dulgherie, astereală, țiglă metalică și ceramică, tablă, jgheaburi, gulere de coș, lucarne, terase și foișoare. Trimiteți-ne poze și localitatea, și vă răspundem cu pașii următori.
+Acoperișuri noi și reparații în toată România: dulgherie, astereală, țiglă metalică și ceramică, tablă, jgheaburi, gulere de coș, lucarne, terase și foișoare. Trimiteți-ne poze și localitatea, și vă răspundem cu pașii următori.
 ```
 - **Greeting message** (*Mesaj de întâmpinare*):
 ```
@@ -173,7 +173,7 @@ Bună ziua! Acum suntem pe șantier sau în afara programului. Lăsați-ne poze 
     ```
   - `/zona`:
     ```
-    Lucrăm în Timișoara și în localitățile din jur (Dumbrăvița, Giroc, Chișoda, Ghiroda, Moșnița Nouă, Săcălaz) și, pentru lucrări mai mari, în tot județul Timiș. În ce localitate este casa?
+    Lucrăm în toată România: suntem din Timișoara și mergem cu echipa oriunde în țară. În ce localitate este casa?
     ```
 
 ## Google Business Profile (Google Maps)
@@ -186,15 +186,15 @@ Bună ziua! Acum suntem pe șantier sau în afara programului. Lăsați-ne poze 
 | Main category | Roofing contractor (*Antreprenor acoperișuri*) |
 | Other categories | Gutter cleaning service (*Serviciu de curățare a jgheaburilor*), only if he does it; Carpenter (*Tâmplar*/*Dulgher*); Construction company (*Companie de construcții*) |
 | Address | Service-area business: **hide the address** (Piața Alexandru Mocioni is the registered office, not a place customers visit) |
-| Service area | Timișoara, Dumbrăvița, Giroc, Chișoda, Ghiroda, Moșnița Nouă, Săcălaz, Sânmihaiu Român, Remetea Mare, Dudeștii Noi, Becicherecu Mic, Utvin, Județul Timiș |
+| Service area | Timiș, Arad, Caraș-Severin and Hunedoara counties. Google wants the service area within about 2 hours' drive of his base and suspends profiles that list the whole country, so the description says he works nationally instead |
 | Phone | `[TELEFON]` |
 | Website | https://acoperisultopconstruct.ro/ |
 | Hours | As he confirms |
 | Logo / cover | `brand/profil-1080.png` / F1 |
 
-**Description** (max 750 characters; this one is 504):
+**Description** (max 750 characters; this one is 503):
 ```
-Acoperișul Top Construct face acoperișuri noi și reparații în Timișoara și în localitățile din jur, iar pentru lucrări mai mari în tot județul Timiș.
+Acoperișul Top Construct face acoperișuri noi și reparații în toată România. Suntem din Timișoara și lucrăm în orașe, comune și sate din toată țara.
 
 Lucrăm tot acoperișul: dulgherie și șarpante, astereală, folie anticondens, caroiaj din șipci, țiglă metalică, țiglă ceramică și tablă, jgheaburi, burlane și gulere de coș. Facem și lucarne, terase și foișoare.
 
@@ -221,13 +221,13 @@ Acoperiș nou complet · Înlocuire acoperiș · Dulgherie și șarpante · Mont
 |---|---|
 | Name | Acoperișul Top Construct |
 | Username | `acoperisultopconstruct` (no account found on 28 Nov 2026; fallback `acoperisul.top.construct`) |
-| Bio (max 80 characters; this one is 76) | `Acoperișuri noi și reparații 🏠 Timișoara și jud. Timiș. Ofertă pe WhatsApp 👇` |
+| Bio (max 80 characters; this one is 70) | `Acoperișuri noi și reparații 🏠 În toată România. Ofertă pe WhatsApp 👇` |
 | Link | `https://wa.me/40[TELEFON]` (TikTok shows the link only on business accounts, sometimes only after 1,000 followers; until then the bio points to WhatsApp and the number goes in "Contact") |
 
 **3 video ideas** (photo slideshows from his own photos; 8–15 s, a trending sound kept low, the text on screen):
-1. **"De la șipci la țiglă"**: F10 → F9 → F1. On screen: `Structura` → `Folie + șipci` → `Gata ✅`. Caption: `Ce se ascunde sub un acoperiș bine făcut 🏠 #acoperis #timisoara #dulgherie`
-2. **"Ce acoperiș alegeți?"**: F1 (ceramică) → F2 (țiglă metalică) → F6 (tablă) → F3 (ceramică glazurată), one word on each: `Ceramică?` `Țiglă metalică?` `Tablă?` `Glazurată?`. Ending: `Scrieți-ne în comentarii ce ați alege 👇`. Caption: `Ce acoperiș ați pune pe casa voastră? #acoperis #tiglametalica #timisoara`
-3. **"Detaliile care contează"**: zooms (Ken Burns) on F5 (gutter line) → F7 (gutter) → F6 (ridge flashing). On screen: `Jgheabul` → `Burlanul` → `Coama`. Ending: `Trimiteți-ne poze cu acoperișul vostru pe WhatsApp`. Caption: `3 detalii pe care să le verificați înainte de iarnă #acoperis #jgheaburi #timisoara`
+1. **"De la șipci la țiglă"**: F10 → F9 → F1. On screen: `Structura` → `Folie + șipci` → `Gata ✅`. Caption: `Ce se ascunde sub un acoperiș bine făcut 🏠 #acoperis #romania #dulgherie`
+2. **"Ce acoperiș alegeți?"**: F1 (ceramică) → F2 (țiglă metalică) → F6 (tablă) → F3 (ceramică glazurată), one word on each: `Ceramică?` `Țiglă metalică?` `Tablă?` `Glazurată?`. Ending: `Scrieți-ne în comentarii ce ați alege 👇`. Caption: `Ce acoperiș ați pune pe casa voastră? #acoperis #tiglametalica #romania`
+3. **"Detaliile care contează"**: zooms (Ken Burns) on F5 (gutter line) → F7 (gutter) → F6 (ridge flashing). On screen: `Jgheabul` → `Burlanul` → `Coama`. Ending: `Trimiteți-ne poze cu acoperișul vostru pe WhatsApp`. Caption: `3 detalii pe care să le verificați înainte de iarnă #acoperis #jgheaburi #romania`
 
 When he can, short videos filmed on the job (a 360° turn on the scaffolding, a before/after) work better than photos. Never film people on the roof without visible fall protection.
 
@@ -246,6 +246,6 @@ On 28 Nov 2026, the ad account has **no page and no Instagram** for him, so no f
 2. The Lead Ads Terms accepted for that page.
 3. The privacy policy page (`confidentialitate/`, like the other clients).
 4. The lead form, built from `../playbooks/meta-lead-form.md`. Ending screen and call button: Toma's number.
-5. A decision on the overlap with HRL and Acoperișul tău perfect in Timiș.
+5. Toma's OK on the split by type of work (see Overlap above).
 
 Then: 4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F6 and F9, created **paused**. Activation and budget only with Toma's OK.
