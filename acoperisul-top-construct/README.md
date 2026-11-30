@@ -298,8 +298,8 @@ Images are in `reclame/` (1080×1350), made in Canva from the Euro Tetto layout 
 | 3 | `tc-3-acoperis-in-lucru.jpg` | House with new battens, tiles stacked | Acoperiș nou complet, cu folie, șipci și țiglă. |
 | 4 | `tc-4-tigla-jgheab.jpg` | Glazed red tiles + new gutter | Țiglă ceramică nouă, cu jgheaburi noi. |
 
-**In Meta (30 Nov 2026), staged as a draft in Ads Manager, not published:**
+**In Meta: published by Toma's OK on 30 Nov 2026 (ACTIVE, in Meta review at publish time):**
 - Campaign `Top Construct · Formular · Toată țara` (120249915019580133): Leads, **20 lei/day** at campaign level (Toma, 30 Nov 2026), lowest cost.
 - Ad set `Top Construct · România · Formular` (120249915026800133): all of Romania, 25+, Advantage+ audience and placements, leads on the form, page 1381704361702642 + Instagram `acoperisultopconstruct`.
 - Ads (button "Obțineți ofertă" → form 1669566168201957): TC 1 Acoperiș nou (120249915027910133), TC 2 Șarpantă nouă (120249915028010133), TC 3 Acoperiș în lucru (120249915028190133), TC 4 Țiglă ceramică + jgheab (120249915028230133).
-- Publish only with Toma's OK.
+- Published 30 Nov 2026 with Toma's OK. Check cost per lead after 3 days; pause weak ads, never delete.
