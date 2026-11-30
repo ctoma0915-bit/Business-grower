@@ -5,7 +5,7 @@ ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof str
 **Before publishing:**
 - **Phone:** written as `[TELEFON]` below (in links: `40[TELEFON]` without the leading 0). **`[TELEFON]` = Toma's own number** (Toma, 30 Nov 2026), on every profile, button, link and the lead form, so customers reach Toma first (as with HRL). The digits are not stored here because the repo is public.
 - **Claims:** his site mentions a warranty, "peste 100 de lucrări" and a 5.0 Google rating. These texts use none of them until he confirms.
-- **Overlap:** Acoperișul tău perfect, HRL and Euro Tetto also target all of Romania, and Nord Roof has București + Ilfov. Proposed split by type of work: his ads are about complete roofs built from scratch (carpentry and roof structure, ceramic tiles, underlay and battens), which his photos show. They stay away from repairs and gutters (Acoperișul tău perfect), metal tiles and fences (Euro Tetto), and standing-seam metal, modular houses and terraces (HRL). Exclude București + Ilfov. Toma decides.
+- **Overlap:** Acoperișul tău perfect, HRL and Euro Tetto also target all of Romania, and Nord Roof has București + Ilfov. Proposed split by type of work: his ads are about complete roofs built from scratch (carpentry and roof structure, ceramic tiles, underlay and battens), which his photos show. They stay away from repairs and gutters (Acoperișul tău perfect), metal tiles and fences (Euro Tetto), and standing-seam metal, modular houses and terraces (HRL). **Approved by Toma (30 Nov 2026): this split, targeting the whole country, București + Ilfov included.**
 - **Photos:** only his own job photos (the 10 already in ad account 1448702690687230, listed under "Photos" below). Some may be from jobs abroad: ask him, and never caption a photo with a town unless he confirms the job was there.
 
 ## Status (28 Nov 2026)
@@ -246,6 +246,6 @@ On 28 Nov 2026, the ad account has **no page and no Instagram** for him, so no f
 2. The Lead Ads Terms accepted for that page.
 3. The privacy policy page (`confidentialitate/`, like the other clients).
 4. The lead form, built from `../playbooks/meta-lead-form.md`. Ending screen and call button: Toma's number.
-5. Toma's OK on the split by type of work (see Overlap above).
+5. Done: split by type of work approved, whole country (see Overlap above).
 
 Then: 4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F6 and F9, created **paused**. Activation and budget only with Toma's OK.
