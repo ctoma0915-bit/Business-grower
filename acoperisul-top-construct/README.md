@@ -12,8 +12,8 @@ ACOPERISUL TOP CONSTRUCT S.R.L., Timișoara: complete roofs, carpentry (roof str
 
 | Profile | Has it? | Kit |
 |---|---|---|
-| Facebook page | No (not in Toma's ad account) | Ready, below |
-| Instagram | No | Ready, below |
+| Facebook page | **Created 30 Nov 2026** (1381704361702642) | Ready, below |
+| Instagram | **Created 30 Nov 2026** (`acoperisultopconstruct`) | Ready, below |
 | WhatsApp Business | Unknown: ask him whether his number already runs WhatsApp Business | Ready, below |
 | Google Business Profile | **Probably yes**: his site links a Google Maps listing with 5 reviews. Check it before creating a new one, since a duplicate gets suspended | Texts ready, below |
 | TikTok | No account found with these usernames | Ready, below |
@@ -239,13 +239,52 @@ When he can, short videos filmed on the job (a 360° turn on the scaffolding, a 
 4. WhatsApp Business, Google, TikTok (he does the Google verification video).
 5. Then the lead form and ads (below).
 
-## Meta lead form and ads (blocked)
+## Pages (created 30 Nov 2026)
 
-On 28 Nov 2026, the ad account has **no page and no Instagram** for him, so no form or ads can be created yet. Missing, in order:
-1. The Facebook page, added to the business partner's Business Suite and visible to ad account 1448702690687230.
-2. The Lead Ads Terms accepted for that page.
-3. The privacy policy page (`confidentialitate/`, like the other clients).
-4. The lead form, built from `../playbooks/meta-lead-form.md`. Ending screen and call button: Toma's number.
-5. Done: split by type of work approved, whole country (see Overlap above).
+- Facebook page **Acoperișul Top Construct**, page ID **1381704361702642**, visible to the ad tools.
+- Instagram **`acoperisultopconstruct`** (17841480805519260), linked to the page and visible to ad account 1448702690687230.
 
-Then: 4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F9 and F10 (complete roofs: ceramic tiles, underlay, battens), targeting all of Romania, created **paused**. Activation and budget only with Toma's OK.
+## Meta lead form (Instant Form)
+
+Built from `../playbooks/meta-lead-form.md`. Create it in **business.facebook.com → All tools → Instant forms → Create form**, on the **Acoperișul Top Construct** page. Accept the Lead Ads Terms if Meta asks (the page hasn't run ads yet, so it probably will).
+
+| Setting | Value |
+|---|---|
+| Form name | `Acoperișul Top Construct · Ofertă rapidă` |
+| Type | **More volume** (*Volum mai mare*) |
+| Intro | Off. If Meta insists: ad image + headline `Ofertă gratuită în 5 secunde`, no description |
+| Language | Romanian |
+| Sharing | Restricted |
+
+**Questions description:**
+```
+✅ Gratuit și fără obligații
+✅ Numele și telefonul sunt deja completate
+👉 Alegeți o variantă și apăsați Trimiteți
+```
+
+**Questions:**
+1. Multiple choice, `Cu ce vă putem ajuta?` (matches his lane: complete roofs built from scratch):
+   - `Acoperiș nou pentru casă nouă`
+   - `Schimb tot acoperișul vechi`
+   - `Șarpantă nouă din lemn`
+   - `Altă lucrare la acoperiș`
+2. Prefill: **Full name**, **Phone number**, **City** (*Oraș*). He works nationally, so the town matters; it is prefilled, so it costs no typing. Nothing else.
+
+**Privacy policy:** text `Politica de confidențialitate`, link `https://ctoma0915-bit.github.io/Business-grower/acoperisul-top-construct/confidentialitate/` (live once this branch is merged into `main`).
+
+**Ending screen:**
+- Headline: `Gata! Am primit cererea ✅`
+- Description: `Vă sunăm noi în cel mai scurt timp, de pe [TELEFON]. Nu mai trebuie să faceți nimic.`
+- Button: **Call business**, text `Sunați-ne acum`, number `[TELEFON]` (Toma's number).
+
+After publishing, send the **form ID**: the ads can't be built without it.
+
+**Ad text ending** (same promise as the form):
+```
+👉 Apăsați „Obțineți ofertă”: numele și telefonul se completează singure. Durează 5 secunde, gratuit și fără obligații.
+```
+
+## Ads (next)
+
+4 ads in the Euro Tetto layout (Canva DAHb_BUkt9Q, photo swapped), from F1, F3, F9 and F10 (complete roofs: ceramic tiles, underlay, battens), all of Romania, created **paused**. Activation and budget only with Toma's OK. Blocked only by the form ID.
