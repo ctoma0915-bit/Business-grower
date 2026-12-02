@@ -141,7 +141,6 @@ Built from `../playbooks/meta-lead-form.md`. Create it in **business.facebook.co
    - `Acoperiș nou sau înlocuire`
    - `Reparație la acoperiș`
    - `Jgheaburi și burlane`
-   - `Termoizolație (pod, mansardă)`
 2. Prefill: **Full name**, **Phone number**, **City** (*Oraș*). The ads run in the whole country, so the town is needed; it is prefilled, so it costs no typing.
 
 **Privacy policy:** text `Politica de confidențialitate`, link `https://ctoma0915-bit.github.io/Business-grower/acoperisul-tau-perfect/confidentialitate/`
