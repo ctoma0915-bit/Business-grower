@@ -145,3 +145,7 @@ Images are in `reclame/` (1080×1350; `sursa.html` regenerates them). The photos
 - 28 Nov 2026: ET 5 Țiglă metalică (120249894897160133) and ET 6 Gard metalic (120249894897220133) added as **drafts** in the same ad set (not published, no spend). Images `reclame/reclama-5-tigla-metalica.png` and `reclama-6-gard-metalic.png`. Publish only with Toma's OK.
 - 28 Nov 2026 check: no delivery errors, no rejected ads. ET 1: 42.54 lei, 3 leads (14.18 lei/lead); ET 3: 7.59 lei, 0; ET 4: 1.69 lei, 0; ET 2: 0.70 lei, 0. None meets the pause rule.
 - Social media kits: `social-media.md`.
+
+**New form (3 Dec 2026): `Euro Tetto · Ofertă confirmată`, ID 1895108291520774.** Higher intent; questions: job type, timing, building (owner / new build / firm / for someone else); prefill name, phone, city.
+- Drafts on the new form (not published, no spend): ET 1b (120249965152590133), ET 2b (120249965152700133), ET 3b (120249965152890133), ET 4b (120249965152980133). ET 5 and ET 6 drafts switched to the new form. Ad text last line: "…alegeți 3 răspunsuri și trimiteți. Gratuit și fără obligații."
+- Plan with Toma's OK: publish the b-ads, then pause ET 1–4 once the b-ads deliver (never delete). Budget unchanged.
