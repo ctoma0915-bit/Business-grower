@@ -149,3 +149,5 @@ Images are in `reclame/` (1080×1350; `sursa.html` regenerates them). The photos
 **New form (3 Dec 2026): `Euro Tetto · Ofertă confirmată`, ID 1895108291520774.** Higher intent; questions: job type, timing, building (owner / new build / firm / for someone else); prefill name, phone, city.
 - Drafts on the new form (not published, no spend): ET 1b (120249965152590133), ET 2b (120249965152700133), ET 3b (120249965152890133), ET 4b (120249965152980133). ET 5 and ET 6 drafts switched to the new form. Ad text last line: "…alegeți 3 răspunsuri și trimiteți. Gratuit și fără obligații."
 - Plan with Toma's OK: publish the b-ads, then pause ET 1–4 once the b-ads deliver (never delete). Budget unchanged.
+
+**Area (3 Dec 2026, Toma):** only Brașov, Buzău, Ialomița, București, Ilfov, Prahova and Dâmbovița. Ad set targeting set to these 7 counties, Meta location expansion off. This replaces the earlier "whole country".
