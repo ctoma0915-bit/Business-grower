@@ -152,3 +152,4 @@ Images are in `reclame/` (1080×1350; `sursa.html` regenerates them). The photos
 
 **Area (3 Dec 2026, Toma):** only Brașov, Buzău, Ialomița, București, Ilfov, Prahova and Dâmbovița. Ad set targeting set to these 7 counties, Meta location expansion off. This replaces the earlier "whole country".
 - 3 Dec 2026: ET 1b–4b published with Toma's OK (in Meta review). Next: pause ET 1–4 once the b-ads deliver. ET 5 and ET 6 stay drafts.
+- 3 Dec 2026 (evening): ET 1b–4b approved and delivering, so ET 1–4 were paused (not deleted), as Toma approved. All leads now go through form 1895108291520774.
