@@ -314,6 +314,6 @@ Plain words only: "scândură pe acoperiș", not "astereală" (Toma, 8 Dec 2026)
 - Ad set `Top Construct · Județul Timiș · Formular` (120249915026800133): **Timiș County** (region 3092; Toma, 8 Dec 2026), 25+, Advantage+ audience and placements, leads on the form, page 1381704361702642 + Instagram `acoperisultopconstruct`.
 - Button "Obțineți ofertă" → form 1669566168201957 on every ad.
 - **Live since 8 Dec 2026:** TC 1 · Timiș (120250040875310133), TC 2 · Timiș · v2 (120250040951360133; image says "Dulgherie · Scânduri · Acoperiș complet"), TC 3 · Timiș (120250040875390133), TC 4 · Timiș (120250040875440133).
-- **Draft, waiting for Toma's OK:** TC 5 Anti-păsări streașină · Timiș (120250040875560133), TC 6 Cuiburi sub acoperiș · Timiș (120250040875680133).
+- **Live since 8 Dec 2026 (Toma's OK, same ad set and budget):** TC 5 Anti-păsări streașină · Timiș (120250040875560133), TC 6 Cuiburi sub acoperiș · Timiș (120250040875680133).
 - **Paused 8 Dec 2026, kept:** TC 2 · Timiș (120250040875350133, image said "Astereală"). Said "toată România": TC 1 Acoperiș nou (120249915027910133), TC 2 Șarpantă nouă (120249915028010133), TC 3 Acoperiș în lucru (120249915028190133), TC 4 Țiglă ceramică + jgheab (120249915028230133). Up to then: 9 leads for 154.65 lei.
 - Check cost per lead after 3 days; pause weak ads, never delete.
