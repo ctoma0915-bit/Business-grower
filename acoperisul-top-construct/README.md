@@ -298,7 +298,7 @@ After publishing, send the **form ID**: the ads can't be built without it.
 
 Images are in `reclame/` (1080×1350), made in Canva from the Euro Tetto layout (copies of DAHb_BUkt9Q: DAHcZ50ir1w, DAHcZ-WGQhY, DAHcZ9bv1aw, DAHcZ1PD7js, DAHdIxckx0A, DAHdIxYmFbE) with his real photos, unedited (ad 6 is cropped so no person shows). Footer on every image: small house logo (`brand/simbol-alb.png`, Canva asset MAHdJCotHn8) + `ACOPERIȘUL TOP CONSTRUCT · JUDEȚUL TIMIȘ` (Toma, 8 Dec 2026; before that `TOP CONSTRUCT · TOATĂ ROMÂNIA`, then `TOP CONSTRUCT · JUDEȚUL TIMIȘ`). No AI disclosure (real photos); Advantage+ image and text edits turned off.
 
-**Phone on the ads (Toma, 8 Dec 2026):** the live images also carry a large orange line `Sunați: [NUMĂR RECLAME]` under the footer, replacing the old image text "Cereți o ofertă →". [NUMĂR RECLAME] is a separate number Toma gave for the ads (not `[TELEFON]`); it is kept out of this public repo, so the images in `reclame/` are the versions without it, and the live images with the number are only in Canva and in Meta.
+**Phone on the ads (Toma, 8 Dec 2026):** the live images also carry a large orange line `Sunați: [NUMĂR RECLAME]` under the footer, replacing the old image text "Cereți o ofertă →". [NUMĂR RECLAME] is the client's own number (Toma, 8 Dec 2026), not `[TELEFON]` (Toma's number, which stays on the pages, profiles and form), so calls from the ads go straight to him; it is kept out of this public repo, so the images in `reclame/` are the versions without it, and the live images with the number are only in Canva and in Meta.
 
 | # | Image | Photo | Headline on image |
 |---|---|---|---|
