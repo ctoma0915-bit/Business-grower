@@ -77,7 +77,7 @@ Acoperișul Top Construct face acoperișuri noi și reparații în Timișoara ș
 Ce facem:
 • Acoperișuri complete, de la șarpantă la jgheaburi
 • Dulgherie și șarpante
-• Astereală, folie anticondens și caroiaj din șipci
+• Scândură pe acoperiș, folie anticondens și caroiaj din șipci
 • Țiglă metalică, țiglă ceramică și tablă
 • Jgheaburi, burlane și gulere de coș
 • Reparații și infiltrații
@@ -148,7 +148,7 @@ If his number already runs ordinary WhatsApp, he moves it to WhatsApp Business i
 - **Address:** Timișoara, jud. Timiș · **Website:** https://acoperisultopconstruct.ro/ · **Hours:** as he confirms
 - **Description:**
 ```
-Acoperișuri noi și reparații în Timișoara și județul Timiș: dulgherie, astereală, țiglă metalică și ceramică, tablă, jgheaburi, gulere de coș, lucarne, terase și foișoare. Trimiteți-ne poze și localitatea, și vă răspundem cu pașii următori.
+Acoperișuri noi și reparații în Timișoara și județul Timiș: dulgherie, scândură pe acoperiș, țiglă metalică și ceramică, tablă, jgheaburi, gulere de coș, lucarne, terase și foișoare. Trimiteți-ne poze și localitatea, și vă răspundem cu pașii următori.
 ```
 - **Greeting message** (*Mesaj de întâmpinare*):
 ```
@@ -196,13 +196,13 @@ Bună ziua! Acum suntem pe șantier sau în afara programului. Lăsați-ne poze 
 ```
 Acoperișul Top Construct face acoperișuri noi și reparații în Timișoara și în tot județul Timiș, în orașe, comune și sate.
 
-Lucrăm tot acoperișul: dulgherie și șarpante, astereală, folie anticondens, caroiaj din șipci, țiglă metalică, țiglă ceramică și tablă, jgheaburi, burlane și gulere de coș. Facem și lucarne, terase și foișoare.
+Lucrăm tot acoperișul: dulgherie și șarpante, scândură pe acoperiș, folie anticondens, caroiaj din șipci, țiglă metalică, țiglă ceramică și tablă, jgheaburi, burlane și gulere de coș. Facem și lucarne, terase și foișoare.
 
 Pentru o ofertă, trimiteți-ne pe WhatsApp 2–3 poze cu acoperișul și localitatea. Venim la măsurători și vă spunem ce e de făcut și cât costă.
 ```
 
 **Services** (add each under *Servicii*, without prices):
-Acoperiș nou complet · Înlocuire acoperiș · Dulgherie și șarpante · Montaj astereală · Montaj folie anticondens · Caroiaj din șipci · Montaj țiglă metalică · Montaj țiglă ceramică · Montaj tablă cutată și fălțuită · Reparații acoperiș și infiltrații · Jgheaburi și burlane · Gulere de coș · Lucarne · Terase · Foișoare
+Acoperiș nou complet · Înlocuire acoperiș · Dulgherie și șarpante · Montaj scândură pe acoperiș · Montaj folie anticondens · Caroiaj din șipci · Montaj țiglă metalică · Montaj țiglă ceramică · Montaj tablă cutată și fălțuită · Reparații acoperiș și infiltrații · Jgheaburi și burlane · Gulere de coș · Lucarne · Terase · Foișoare
 
 **Verification** (only for a new or claimed profile):
 1. business.google.com → **Adăugați afacerea** (or **Revendicați** on the existing listing), signed in with *his* Google account, so the profile is his.
@@ -307,13 +307,13 @@ Images are in `reclame/` (1080×1350), made in Canva from the Euro Tetto layout 
 | 5 | `tc-5-anti-pasari-streasina.jpg` | Eave corner closed with sheet metal | Fără cuiburi de păsări sub streașină. |
 | 6 | `tc-6-cuiburi-sub-acoperis.jpg` | Gable eave closed with sheet metal | Păsările își fac cuib sub acoperiș? |
 
-Ad texts end with "În Timișoara și în tot județul Timiș." (or "Lucrăm în Timișoara și în tot județul Timiș."), then the line about the button. Anti-bird ads: "Închidem golurile de sub acoperiș / streașina cu tablă", with no claims about species, materials or warranties.
+Plain words only: "scândură pe acoperiș", not "astereală" (Toma, 8 Dec 2026). Ad texts end with "În Timișoara și în tot județul Timiș." (or "Lucrăm în Timișoara și în tot județul Timiș."), then the line about the button. Anti-bird ads: "Închidem golurile de sub acoperiș / streașina cu tablă", with no claims about species, materials or warranties.
 
 **In Meta (ad account 1448702690687230):**
 - Campaign `Top Construct · Formular · Județul Timiș` (120249915019580133): Leads, **20 lei/day** at campaign level (Toma, 30 Nov 2026), lowest cost.
 - Ad set `Top Construct · Județul Timiș · Formular` (120249915026800133): **Timiș County** (region 3092; Toma, 8 Dec 2026), 25+, Advantage+ audience and placements, leads on the form, page 1381704361702642 + Instagram `acoperisultopconstruct`.
 - Button "Obțineți ofertă" → form 1669566168201957 on every ad.
-- **Live since 8 Dec 2026:** TC 1 · Timiș (120250040875310133), TC 2 · Timiș (120250040875350133), TC 3 · Timiș (120250040875390133), TC 4 · Timiș (120250040875440133).
+- **Live since 8 Dec 2026:** TC 1 · Timiș (120250040875310133), TC 2 · Timiș · v2 (120250040951360133; image says "Dulgherie · Scânduri · Acoperiș complet"), TC 3 · Timiș (120250040875390133), TC 4 · Timiș (120250040875440133).
 - **Draft, waiting for Toma's OK:** TC 5 Anti-păsări streașină · Timiș (120250040875560133), TC 6 Cuiburi sub acoperiș · Timiș (120250040875680133).
-- **Paused 8 Dec 2026, kept (said "toată România"):** TC 1 Acoperiș nou (120249915027910133), TC 2 Șarpantă nouă (120249915028010133), TC 3 Acoperiș în lucru (120249915028190133), TC 4 Țiglă ceramică + jgheab (120249915028230133). Up to then: 9 leads for 154.65 lei.
+- **Paused 8 Dec 2026, kept:** TC 2 · Timiș (120250040875350133, image said "Astereală"). Said "toată România": TC 1 Acoperiș nou (120249915027910133), TC 2 Șarpantă nouă (120249915028010133), TC 3 Acoperiș în lucru (120249915028190133), TC 4 Țiglă ceramică + jgheab (120249915028230133). Up to then: 9 leads for 154.65 lei.
 - Check cost per lead after 3 days; pause weak ads, never delete.
