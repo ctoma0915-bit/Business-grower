@@ -296,7 +296,9 @@ After publishing, send the **form ID**: the ads can't be built without it.
 
 ## Ads
 
-Images are in `reclame/` (1080×1350), made in Canva from the Euro Tetto layout (copies of DAHb_BUkt9Q: DAHcZ50ir1w, DAHcZ-WGQhY, DAHcZ9bv1aw, DAHcZ1PD7js, DAHdIxckx0A, DAHdIxYmFbE) with his real photos, unedited (ad 6 is cropped so no person shows). Footer on every image: `TOP CONSTRUCT · JUDEȚUL TIMIȘ` (8 Dec 2026; before that `TOATĂ ROMÂNIA`). No AI disclosure (real photos); Advantage+ image and text edits turned off.
+Images are in `reclame/` (1080×1350), made in Canva from the Euro Tetto layout (copies of DAHb_BUkt9Q: DAHcZ50ir1w, DAHcZ-WGQhY, DAHcZ9bv1aw, DAHcZ1PD7js, DAHdIxckx0A, DAHdIxYmFbE) with his real photos, unedited (ad 6 is cropped so no person shows). Footer on every image: small house logo (`brand/simbol-alb.png`, Canva asset MAHdJCotHn8) + `ACOPERIȘUL TOP CONSTRUCT · JUDEȚUL TIMIȘ` (Toma, 8 Dec 2026; before that `TOP CONSTRUCT · TOATĂ ROMÂNIA`, then `TOP CONSTRUCT · JUDEȚUL TIMIȘ`). No AI disclosure (real photos); Advantage+ image and text edits turned off.
+
+**Phone on the ads (Toma, 8 Dec 2026):** the live images also carry a large orange line `Sunați: [NUMĂR RECLAME]` under the footer, replacing the old image text "Cereți o ofertă →". [NUMĂR RECLAME] is the client's own number (Toma, 8 Dec 2026), not `[TELEFON]` (Toma's number, which stays on the pages, profiles and form), so calls from the ads go straight to him; it is kept out of this public repo, so the images in `reclame/` are the versions without it, and the live images with the number are only in Canva and in Meta.
 
 | # | Image | Photo | Headline on image |
 |---|---|---|---|
@@ -307,13 +309,12 @@ Images are in `reclame/` (1080×1350), made in Canva from the Euro Tetto layout 
 | 5 | `tc-5-anti-pasari-streasina.jpg` | Eave corner closed with sheet metal | Fără cuiburi de păsări sub streașină. |
 | 6 | `tc-6-cuiburi-sub-acoperis.jpg` | Gable eave closed with sheet metal | Păsările își fac cuib sub acoperiș? |
 
-Plain words only: "scândură pe acoperiș", not "astereală" (Toma, 8 Dec 2026). Ad texts end with "În Timișoara și în tot județul Timiș." (or "Lucrăm în Timișoara și în tot județul Timiș."), then the line about the button. Anti-bird ads: "Închidem golurile de sub acoperiș / streașina cu tablă", with no claims about species, materials or warranties.
+Plain words only: "scândură pe acoperiș", not "astereală" (Toma, 8 Dec 2026). Ad texts end with "În Timișoara și în tot județul Timiș." (or "Lucrăm în Timișoara și în tot județul Timiș."), then `📞 Sunați direct: [NUMĂR RECLAME]` on its own line (Facebook and Instagram usually make it tappable on phones, but Meta decides), then the line about the button, starting "👉 Sau apăsați „Obțineți ofertă”". Anti-bird ads: "Închidem golurile de sub acoperiș / streașina cu tablă", with no claims about species, materials or warranties.
 
 **In Meta (ad account 1448702690687230):**
 - Campaign `Top Construct · Formular · Județul Timiș` (120249915019580133): Leads, **20 lei/day** at campaign level (Toma, 30 Nov 2026), lowest cost.
 - Ad set `Top Construct · Județul Timiș · Formular` (120249915026800133): **Timiș County** (region 3092; Toma, 8 Dec 2026), 25+, Advantage+ audience and placements, leads on the form, page 1381704361702642 + Instagram `acoperisultopconstruct`.
 - Button "Obțineți ofertă" → form 1669566168201957 on every ad.
-- **Live since 8 Dec 2026:** TC 1 · Timiș (120250040875310133), TC 2 · Timiș · v2 (120250040951360133; image says "Dulgherie · Scânduri · Acoperiș complet"), TC 3 · Timiș (120250040875390133), TC 4 · Timiș (120250040875440133).
-- **Live since 8 Dec 2026 (Toma's OK, same ad set and budget):** TC 5 Anti-păsări streașină · Timiș (120250040875560133), TC 6 Cuiburi sub acoperiș · Timiș (120250040875680133).
-- **Paused 8 Dec 2026, kept:** TC 2 · Timiș (120250040875350133, image said "Astereală"). Said "toată România": TC 1 Acoperiș nou (120249915027910133), TC 2 Șarpantă nouă (120249915028010133), TC 3 Acoperiș în lucru (120249915028190133), TC 4 Țiglă ceramică + jgheab (120249915028230133). Up to then: 9 leads for 154.65 lei.
+- **Live since 8 Dec 2026 (phone version):** TC 1 · telefon (120250044840450133), TC 2 · telefon (120250044840520133), TC 3 · telefon (120250044840610133), TC 4 · telefon (120250044840680133), TC 5 · telefon (120250044840860133), TC 6 · telefon (120250044841010133).
+- **Paused 8 Dec 2026, kept:** the logo versions without phone (120250041525260133, 120250041525800133, 120250041526910133, 120250041527460133, 120250041527570133, 120250041528050133), the earlier Timiș versions without logo (120250040875310133, 120250040875350133, 120250040951360133, 120250040875390133, 120250040875440133, 120250040875560133, 120250040875680133) and the 4 first ads that said "toată România" (120249915027910133, 120249915028010133, 120249915028190133, 120249915028230133). Up to the switch to Timiș: 9 leads for 154.65 lei.
 - Check cost per lead after 3 days; pause weak ads, never delete.
