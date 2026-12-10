@@ -6,7 +6,7 @@ Brand kit and texts for the Facebook page, Instagram account and WhatsApp Busine
 
 **Before publishing:**
 - Area: all of Romania (confirmed by Toma, 18 Nov 2026; until then it was Oradea and Bihor).
-- Customer number: 0738 049 791 (confirmed by Toma, 16 Nov 2026). It is used everywhere: buttons, WhatsApp link and About text.
+- Customer number: 0751 782 978, HRL's own number (changed at Toma's request, 10 Dec 2026; until then it was Toma's number). It is used everywhere: buttons, WhatsApp link and About text.
 - Services: the list below is the full list he gave Toma (16 Nov 2026). Don't add others.
 - Posts: only his own photos and jobs. No stock photos presented as his work.
 
@@ -42,7 +42,7 @@ Files are in `brand/` (`sursa-brand.html` regenerates them):
 | Username | `hrlacoperisuri` (if taken: `hrl.acoperisuri`) |
 | Bio (max 101 characters; this one is 84) | `Acoperișuri, tablă fălțuită, case modulare, terase și reabilitări, în toată România.` |
 | Service area | Romania |
-| Button | Send WhatsApp message (*Trimiteți mesaj pe WhatsApp*), number 0738 049 791 |
+| Button | Send WhatsApp message (*Trimiteți mesaj pe WhatsApp*), number 0751 782 978 |
 
 **Details / About:**
 ```
@@ -63,7 +63,7 @@ Cum cereți o ofertă:
 3. Spuneți-ne ce lucrare doriți
 Vă răspundem cu pașii următori și o ofertă.
 
-WhatsApp: wa.me/40738049791
+WhatsApp: wa.me/40751782978
 Zona: toată România.
 ```
 
@@ -74,7 +74,7 @@ Zona: toată România.
 | Name | HRL Acoperișuri |
 | Username | `hrl.acoperisuri` (if taken: `hrlacoperisuri`) |
 | Category | Roofing Service |
-| Link | `https://wa.me/40738049791`, titled `Trimiteți poze pe WhatsApp` |
+| Link | `https://wa.me/40751782978`, titled `Trimiteți poze pe WhatsApp` |
 
 **Bio** (max 150 characters; this one is 135, at most 141 if Instagram counts emoji as 2):
 ```
@@ -86,7 +86,7 @@ Zona: toată România.
 
 ## WhatsApp Business
 
-- **Number:** 0738 049 791
+- **Number:** 0751 782 978
 - **Name:** HRL Acoperișuri
 - **Profile picture:** `brand/profil-1080.png`
 - **Category:** Home Improvement (*Îmbunătățiri pentru locuință*)
@@ -135,7 +135,7 @@ Built from `../playbooks/meta-lead-form.md`. Create it in **business.facebook.co
 **Ending screen:**
 - Headline: `Gata! Am primit cererea ✅`
 - Description: `Vă contactăm noi în cel mai scurt timp. Nu mai trebuie să faceți nimic.`
-- Button: **Call business**, text `Sunați-ne acum`, number `+40 738 049 791`
+- Button: **Call business**, text `Sunați-ne acum`, number `+40 751 782 978`
 
 After publishing, send the **form ID**: the ads can't be built without it.
 
@@ -159,7 +159,7 @@ Use only his real photos and jobs. Don't invent numbers, years or guarantees. Fi
 
 1. **Introduction:** a photo of a job he finished (or the cover image if he has none yet), plus:
    ```
-   Bine ați venit la HRL Acoperișuri! Facem acoperișuri, tablă fălțuită, case modulare, construcții din lemn, terase și reabilitări, în toată România. Trimiteți-ne pe WhatsApp câteva poze și vă spunem ce e de făcut: wa.me/40738049791
+   Bine ați venit la HRL Acoperișuri! Facem acoperișuri, tablă fălțuită, case modulare, construcții din lemn, terase și reabilitări, în toată România. Trimiteți-ne pe WhatsApp câteva poze și vă spunem ce e de făcut: wa.me/40751782978
    ```
 2. **A finished job:** his own before and after photos, plus:
    ```
