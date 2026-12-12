@@ -11,7 +11,9 @@ Stock photos used only as illustrations. They are **not** the client's jobs: nev
 | `foto-stoc-5-montaj-tabla.jpg` | Free stock photo sent by Toma, 18 Nov 2026 (he confirmed it is free to use) | Free licence |
 | `foto-stoc-6-termoizolatie-mansarda.jpg` | [Installing installation in an attic (9337).jpg](https://commons.wikimedia.org/wiki/File:Installing_installation_in_an_attic_(9337).jpg), Wikimedia Commons | CC0 (public domain) |
 | `foto-stoc-7-termoizolatie-pod.jpg` | [Insulating attic (49525467656).jpg](https://commons.wikimedia.org/wiki/File:Insulating_attic_(49525467656).jpg), Wikimedia Commons | Public domain |
-| `foto-stoc-8-reparatie-furtuna.jpg` | [Roofers](https://www.flickr.com/photos/43296902@N00/4363286049), Flickr, found via Openverse | CC0 (public domain) |
-| `foto-stoc-9-tabla-moderna.jpg` | [House Roof (KJMQM11A8G)](https://stocksnap.io/photo/house-roof-KJMQM11A8G), StockSnap | CC0 (public domain) |
-| `foto-stoc-10-tigla-veche.jpg` | [Roof slate shingles](https://www.flickr.com/photos/65798313@N06/7226315482), Flickr, found via Openverse | CC0 (public domain) |
-| `foto-stoc-11-zapada.jpg` | [Couverture hivernale sur Rosheim](https://www.flickr.com/photos/147161025@N05/51639916290), Flickr, found via Openverse | CC0 (public domain) |
+| `foto-ro-1-dulgheri.jpg` | [Dulgheri pe acoperis](https://commons.wikimedia.org/w/index.php?curid=15969585), HectorBalzac, Wikimedia Commons | CC BY-SA 3.0 (credit on the ad; the ad image is shared under the same licence) |
+| `foto-ro-2-tigla-veche.jpg` | [Tiled roof](https://www.flickr.com/photos/91994044@N00/7253739752), quinet, Flickr | CC BY 2.0 (credit on the ad) |
+| `foto-ro-3-sibiu.jpg` | [The roofs have eyes](https://www.flickr.com/photos/12962905@N05/47357375572), Pedro Nuno Caetano, Flickr (Sibiu) | CC BY 2.0 (credit on the ad) |
+| `foto-ro-4-casa-batraneasca.jpg` | [Budurleni - Bistrita-Nasaud](https://www.flickr.com/photos/79653482@N00/5107714027), bortescristian, Flickr | CC BY 2.0 (credit on the ad) |
+| `foto-ro-5-iarna-munte.jpg` | [New-Year's Eve 2010-2011](https://www.flickr.com/photos/79653482@N00/5334974105), bortescristian, Flickr | CC BY 2.0 (credit on the ad) |
+| `foto-ro-6-jgheab.jpg` | [Inceput de primavara la bunici](https://www.flickr.com/photos/79653482@N00/5524160616), bortescristian, Flickr | CC BY 2.0 (credit on the ad) |
